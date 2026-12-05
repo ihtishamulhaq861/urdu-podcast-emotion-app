@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.35.0
+torch>=2.2.0
+transformers>=4.40.0
+sentencepiece>=0.1.99
+numpy>=1.26.0
+pandas>=2.1.0
+matplotlib>=3.8.0
